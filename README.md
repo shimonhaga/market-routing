@@ -72,3 +72,9 @@ uvx --with pymupdf python -I tools/extract_venue.py \
 
 - [最適化を使ってコミケを効率よく回ろう（かすまるのブログ）](https://kasumaru.vivaldi.net/2024/12/24/comic-market-optimise/): 会場をマス目の迷路として扱い、巡回セールスマン問題として解く方法
 - [コミケ巡回ルートメーカー（りゅうせい）](https://note.com/ryuusei_works/n/n17969569ec4a): 重要度の付け方や、当日に訪問チェックして順路を作り直すといった UI
+
+## ライセンス
+
+ソースコードは [MIT License](LICENSE) で公開しています。
+
+会場MAPに由来する情報（ブースの配置・出展者名など）の権利は、各権利者に帰属します。
